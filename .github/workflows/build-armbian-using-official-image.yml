@@ -35,6 +35,7 @@ on:
           - a311d-oes
           - alark35-3500
           - anas3035
+          - ai3399-c
           - aio-3399b
           - aio-3399c
           - aio-3399c-ai
@@ -50,6 +51,7 @@ on:
           - chainedbox
           - cm3588-nas
           - crrc
+          - cx3566-z
           - dc-a588
           - dg3399
           - dg-nas-lite
@@ -80,6 +82,8 @@ on:
           - h88k
           - h88k-v3
           - h96-max-m2
+          - h96-tvbox
+          - hd9901
           - hk1-rbox-k8s
           - houzzkit-f1
           - hs530r
@@ -206,6 +210,7 @@ on:
           - s905x3-ugoosx3
           - s905x3-whale
           - s905x3-x88-pro-x3
+          - s905x3-yzd-s18
           - s905x3-x96air
           - s905x3-x96air-gb
           - s905x3-x96max
@@ -253,19 +258,23 @@ on:
           - tvi3315a
           - vontar-h618
           - vplus
+          - w152d
           - wocyber-a3
           - wxy-oect
           - wxy-oect-mod
           - x88pro13
           - x88pro20
+          - x96-max-plus-ultra
           - x98h
           - x98h-100mb
           - xiaobao
           - xingyicloud
+          - ydzy-box
           - youyeetoo-r1-v3
           - youyeetoo-yy3568
           - youyeetoo-yy3588
           - yskj
+          - z93a
           - zcube1-max
           - zk-r39a
           - ztl-a568
